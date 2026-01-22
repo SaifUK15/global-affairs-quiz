@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Global Affairs Quiz</string>
+    <string name="start_title">Welcome to Global Affairs Quiz</string>
+    <string name="start_subtitle">Test your knowledge of major world events from January 2025 to January 2026</string>
+    <string name="questions_count">500+ Questions</string>
+    <string name="questions_desc">Comprehensive coverage of all major events</string>
+    <string name="time_limit">90 Minutes</string>
+    <string name="time_desc">Timed test to simulate competitive exams</string>
+    <string name="categories_count">11 Categories</string>
+    <string name="categories_desc">Syria, Venezuela, Iran, Gaza, Pakistan &amp; more</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="submit_quiz">Submit Quiz</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="clear_response">Clear Response</string>
+    <string name="mark_for_review">Mark for Review</string>
+    <string name="question_of">Question %1$d of %2$d</string>
+    <string name="time_remaining">Time Remaining</string>
+    <string name="progress">Progress</string>
+    <string name="quiz_completed">Quiz Completed!</string>
+    <string name="correct">Correct</string>
+    <string name="incorrect">Incorrect</string>
+    <string name="unanswered">Unanswered</string>
+    <string name="review_answers">Review Answers</string>
+    <string name="retake_quiz">Retake Quiz</string>
+    <string name="answer_review">Answer Review</string>
+    <string name="all">All</string>
+    <string name="back_to_results">Back to Results</string>
+    <string name="categories">Categories</string>
+    <string name="all_questions">All Questions</string>
+    <string name="question_palette">Question Palette</string>
+    <string name="explanation">Explanation</string>
+    <string name="your_answer">Your Answer</string>
+    <string name="correct_answer">Correct Answer</string>
+    
+    <!-- Categories -->
+    <string name="category_syria">Syria Transition</string>
+    <string name="category_venezuela">Venezuela Operations</string>
+    <string name="category_iran">Iranian Protests</string>
+    <string name="category_gaza">Gaza Peace Process</string>
+    <string name="category_pakistan">Pakistan Global Role</string>
+    <string name="category_summits">International Summits</string>
+    <string name="category_economic">Economic Warfare</string>
+    <string name="category_conflicts">Ongoing Conflicts</string>
+    <string name="category_regional">Regional Developments</string>
+    <string name="category_climate">Climate &amp; Technology</string>
+    <string name="category_details">Dates &amp; Details</string>
+</resources>
